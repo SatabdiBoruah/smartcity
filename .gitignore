@@ -1,0 +1,28 @@
+# Java build outputs
+*.class
+*.jar
+out/
+bin/
+target/
+build/
+
+# Generated runtime files
+city_map.geojson
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store

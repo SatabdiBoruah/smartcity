@@ -1,0 +1,2 @@
+# This repository is a Java application and does not require Python packages.
+# The file is present only to satisfy environments that expect a requirements.txt.
